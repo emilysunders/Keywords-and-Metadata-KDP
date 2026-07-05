@@ -1,0 +1,6 @@
+{
+  "name": "KDP AI Assistant",
+  "description": "An AI-powered assistant for Amazon KDP authors to research keywords, optimize listings, and generate book outlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
